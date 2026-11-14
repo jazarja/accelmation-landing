@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Accelmation">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FF5E0"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+<rect width="64" height="64" rx="15" fill="url(#g)"/>
+<g fill="none" stroke="#06231F" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 49 L37 15 L49 49"/>
+<path d="M18 38 H44"/>
+<path d="M8.5 38 H8.51"/>
+</g>
+</svg>
